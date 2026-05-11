@@ -1,0 +1,9 @@
+<svg width="320" height="384" viewBox="0 0 320 384" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="384" fill="#EAF6FA"/>
+  <circle cx="160" cy="132" r="70" fill="#B8DDE9"/>
+  <path d="M48 346C64 262 103 220 160 220C217 220 256 262 272 346H48Z" fill="#8ABFD2"/>
+  <circle cx="160" cy="126" r="46" fill="#F1C8A8"/>
+  <path d="M107 116C113 72 144 54 180 65C211 74 224 98 218 130C198 108 164 102 107 116Z" fill="#38464F"/>
+  <rect x="102" y="286" width="116" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.8"/>
+  <text x="160" y="326" text-anchor="middle" fill="#3F464C" font-family="Arial, sans-serif" font-size="22" font-weight="700">Your Photo</text>
+</svg>
